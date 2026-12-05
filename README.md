@@ -124,5 +124,5 @@ In the full system, `object_finder.py` also calls a face-recognition module buil
 ## Author
 
 **Ahmed Ali**
-Electrical Engineering Student | Tech Enthusiast
+Electrical Engineering Student |
 LinkedIn: [www.linkedin.com/in/ahmedali88](https://www.linkedin.com/in/ahmedali88)
