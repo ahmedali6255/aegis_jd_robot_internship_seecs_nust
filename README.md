@@ -1,7 +1,7 @@
 # AEGIS-JD: Object Detection & PID Tracking Module
 
 <p align="center">
-  <img src="images/jd-robot.jpg" alt="EZ-Robot JD humanoid used in the AEGIS-JD project" width="320">
+  <img src="jd-robot.jpg" alt="EZ-Robot JD humanoid used in the AEGIS-JD project" width="320">
   <br>
   <em>The EZ-Robot JD humanoid used in AEGIS-JD</em>
 </p>
