@@ -1,5 +1,11 @@
 # AEGIS-JD: Object Detection & PID Tracking Module
 
+<p align="center">
+  <img src="images/jd-robot.jpg" alt="EZ-Robot JD humanoid used in the AEGIS-JD project" width="320">
+  <br>
+  <em>The EZ-Robot JD humanoid used in AEGIS-JD</em>
+</p>
+
 This repository contains **my individual contribution** to AEGIS-JD (Autonomous Engagement & Guardian Intelligence System), a multi-modal control system for the EZ-Robot JD Humanoid, built during my robotics internship as part of a 5-member team.
 
 The full platform combines object detection, gesture/emotion/pose control, speech control, conversational AI, facial recognition, and a security gate. **This repo covers only the module I built: real-time object detection, AI-based target reasoning, and PID-based servo tracking.**
